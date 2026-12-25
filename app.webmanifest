@@ -1,7 +1,7 @@
 {
-  "name": "Goodnight Ranch Jagdkarte",
+  "name": "theHunter Jagdkarte",
   "short_name": "Jagdkarte",
-  "description": "Interaktive Karte für die Goodnight Ranch in theHunter: Call of the Wild. Uhrzeit einstellen und sehen, welches Tier gerade wo trinkt, frisst oder schläft.",
+  "description": "Interaktive Karten für alle 20 Reservate in theHunter: Call of the Wild. Uhrzeit einstellen und sehen, welches Tier gerade wo trinkt, frisst oder schläft.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",

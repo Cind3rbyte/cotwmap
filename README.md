@@ -1,6 +1,6 @@
-# Goodnight Ranch Jagdkarte
+# theHunter Jagdkarte
 
-Interaktive Karte für die Goodnight Ranch in theHunter: Call of the Wild.
+Interaktive Karten für alle 20 Reservate in theHunter: Call of the Wild.
 
 **Zur Karte: https://cind3rbyte.github.io/goodnight-ranch-jagdkarte/**
 
@@ -8,11 +8,12 @@ Interaktive Karte für die Goodnight Ranch in theHunter: Call of the Wild.
 
 ## Was du damit machen kannst
 
-- Uhrzeit aus dem Spiel einstellen oder mitlaufen lassen. Daneben steht, welche der 16 Tiere gerade trinken, fressen oder schlafen und bis wann.
+- Reservat öffnen oder nach einem Tier suchen und sehen, wo es lebt.
+- Uhrzeit aus dem Spiel einstellen oder mitlaufen lassen. Daneben steht, welche Tiere gerade trinken, fressen oder schlafen und bis wann.
 - Zonen nach Tier, Uhrzeit und Zonenart filtern.
+- Steckbriefe für 131 Arten lesen, mit Zeiten, Medaillen, Fellen, Ködern und passender Munition.
 - Zelte, Ansitze und eigene Zonen setzen, benennen und als Text sichern.
 - Tiere auswählen und einen Tagesplan bekommen. Er ordnet sie nach Trinkzeiten und warnt, wenn sich zwei überschneiden oder ein Weg zu weit ist.
-- Munition pro Tier nachsehen.
 
 ## Was die Karte nicht weiß
 
@@ -22,7 +23,7 @@ Für die Herdenpflege hat der Entwickler keine Regeln genannt. Die Tipps dazu ko
 
 ## Auf dem eigenen Gerät
 
-Lad den Ordner herunter und öffne `index.html` im Browser, mehr brauchst du nicht. Marker, Plan und eigene Waffen speichert nur dein Browser. Cookies und Besucherzähler gibt es keine.
+Lad den Ordner herunter und öffne `index.html` im Browser, mehr brauchst du nicht. Marker, Pläne und eigene Waffen speichert nur dein Browser. Cookies und Besucherzähler gibt es keine.
 
 ## Fehler gefunden?
 
@@ -30,7 +31,7 @@ Dann [schreib ihn hier auf](https://github.com/Cind3rbyte/goodnight-ranch-jagdka
 
 ## Rechte
 
-Das ist eine inoffizielle, kostenlose Fan-Seite. Karte, Symbole, Tierbilder und Werte stammen aus theHunter: Call of the Wild.
+Das ist eine inoffizielle, kostenlose Fan-Seite. Karten, Symbole, Tierbilder und Werte stammen aus theHunter: Call of the Wild.
 
 Parts of the materials used are property of Fatalist Development or its affiliates. All rights reserved. This material is not approved or endorsed by Fatalist Development AB or any of its affiliates.
 
