@@ -93,8 +93,8 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--creme);border:3px solid var(--tinte);box-shadow:0 0 0 2px var(--creme)}
 #stunde{--himmel:linear-gradient(90deg,#1c2744 0 17%,#a35f45 25%,#dcae6d 32%,#efdcae 50%,#dcae6d 70%,#9c5140 80%,#1c2744 90%)}
 .striche{position:relative;height:18px;margin:-6px 14px 0;font-size:13px;color:var(--leise)} .striche span{position:absolute;transform:translateX(-50%)}
-#typen{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px 18px 14px;border-bottom:1px solid var(--linie)}
-#typen button{padding:6px 4px;gap:6px;font-size:15px;background:transparent;color:var(--leise)}
+#typen{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:10px 18px 14px;border-bottom:1px solid var(--linie)}
+#typen button{padding:6px 4px;gap:5px;font-size:15px;background:transparent;color:var(--leise)} #typen .sym{width:24px;height:24px}
 #typen button .sym{opacity:.45;filter:saturate(.3)}
 #typen button[aria-pressed=true]{background:var(--hoch);color:var(--text);border-color:var(--k)} #typen button[aria-pressed=true] .sym{opacity:1;filter:none}
 #arten{overflow:auto;flex:1;padding:6px 10px 14px;overscroll-behavior:contain}
@@ -172,7 +172,7 @@ details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;g
 .funde{display:grid;gap:12px;margin-bottom:26px} .funde li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 14px;background:var(--tafel);border:1px solid var(--linie);border-radius:12px;padding:14px 16px} .funde .kopfbild{width:52px;height:52px} .funde p{margin:2px 0 0} .funde .knoepfe{margin-top:10px}
 
 /* Tagesplan */
-.planbox{container-type:inline-size} .planliste{display:none;grid-template-columns:repeat(auto-fill,minmax(156px,1fr));gap:8px;margin-bottom:20px} .planliste button{justify-content:flex-start;text-align:left;padding:6px 8px 6px 6px;gap:9px;font-size:15px} .planliste .kopfbild{width:40px;height:40px;box-shadow:0 0 0 2px var(--k)} .planliste small{display:block;font-size:13px;font-weight:400;color:var(--leise)} .planliste button[aria-pressed=true]{background:var(--creme);color:var(--tinte);border-color:var(--creme)} .planliste button[aria-pressed=true] small{color:inherit}
+.planbox{container-type:inline-size} .planliste{display:none;grid-template-columns:repeat(auto-fill,minmax(156px,1fr));gap:8px;margin-bottom:20px} .planliste button{justify-content:flex-start;text-align:left;padding:6px 8px 6px 6px;gap:7px;font-size:15px} .planliste .kopfbild{width:36px;height:36px;box-shadow:0 0 0 2px var(--k)} .planliste small{display:block;font-size:13px;font-weight:400;color:var(--leise)} .planliste button[aria-pressed=true]{background:var(--creme);color:var(--tinte);border-color:var(--creme)} .planliste button[aria-pressed=true] small{color:inherit}
 .uhrplan{background:var(--tafel);border:1px solid var(--linie);border-radius:12px;padding:18px 20px;margin-bottom:20px}
 .uhrplan h3{font-size:22px;margin:12px 0 6px;color:var(--leise)} .uhrplan h3:first-child{margin-top:0}
 .bahn{position:relative;height:calc(var(--z,1)*50px + 2px);background:linear-gradient(90deg,var(--linie) 1px,transparent 1px) 0 0/12.5% 100% #17120e;border-radius:8px;margin-bottom:4px}
@@ -220,7 +220,7 @@ details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;g
   #karte{grid-template-columns:none;grid-template-rows:minmax(0,1fr) auto}
   #feld{order:1} #tafel{order:2;border:0;border-top:1px solid var(--linie)}
   .uhr{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:0 8px;align-items:center;padding:6px 14px 0} .zeit{display:contents} #uhrzeit{font-size:40px;min-width:76px} #uhrzeit.lang{font-size:28px} .striche,.weit{display:none} .eng{display:inline} #lauf{order:3} #ganztag{order:4;padding:6px 9px}
-  #typen{padding:4px 14px 8px;border:0} #typen button{min-height:44px}
+  #typen{padding:4px 14px 8px;border:0} #typen button{min-height:44px} #typen .sym{width:26px;height:26px}
   #arten{display:flex;gap:4px;overflow:auto hidden;padding:4px 10px 8px;flex:none;scrollbar-width:none} #arten::-webkit-scrollbar{display:none} #arten .teil{display:none}
   .art{width:auto;min-width:80px;flex:none;flex-direction:column;gap:5px;padding:6px 5px 4px;text-align:center;position:relative} .art .kopfbild{width:48px;height:48px} .art b,.art small{display:none} .art .kurz{display:block;font-size:13px;font-weight:500;white-space:nowrap} .art .sym{position:absolute;left:calc(50% + 6px);top:34px;margin:0;width:24px;height:24px}
   #alle{display:flex} #alle i{width:48px;height:48px;border-radius:50%;background:var(--hoch);display:grid;place-items:center;font:400 24px/1 var(--titel);box-shadow:0 0 0 2px var(--linie)} #alle[aria-pressed=true] i{background:var(--creme);color:var(--tinte)}
