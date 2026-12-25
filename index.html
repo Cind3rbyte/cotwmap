@@ -57,6 +57,7 @@ textarea{min-height:120px;font-family:ui-monospace,Consolas,monospace;font-size:
 
 /* Kopfzeile und Reiter */
 #leiste{height:calc(var(--kopf) + var(--so));display:flex;align-items:center;gap:28px;padding:var(--so) max(18px,var(--sr)) 0 max(18px,var(--sl));background:var(--tafel);border-bottom:1px solid var(--linie);z-index:5}
+.name{display:flex;align-items:center;gap:10px;flex:none;font:400 21px/.95 var(--titel);color:var(--creme)} .name svg{width:24px;height:34px}
 .marke{display:flex;align-items:center;gap:10px;height:42px;padding:0 10px 0 14px;border:1px solid var(--linie);border-radius:8px;background:var(--hoch);font:400 28px/1 var(--titel);text-decoration:none;color:var(--text);white-space:nowrap}
 .marke:hover{border-color:#75604d} [data-ansicht=reservate] .marke{border-color:var(--creme)}
 .marke svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
@@ -208,7 +209,7 @@ details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;g
 }
 @media(max-width:999px){
   :root{--unten:calc(58px + var(--su));--kopf:50px} main{padding-bottom:0}
-  #leiste .reiter,#leiste .klein{display:none}
+  #leiste .reiter,#leiste .klein{display:none} #leiste{justify-content:space-between;gap:12px;padding-inline:max(14px,var(--sl)) max(10px,var(--sr))} .marke{height:38px;font-size:24px;gap:8px;padding:0 8px 0 12px} .name{font-size:19px;gap:8px} .name svg{width:22px;height:31px}
   #unten{display:grid;grid-row:3;grid-template-columns:repeat(5,1fr);height:var(--unten);padding:0 var(--sr) var(--su) var(--sl);background:var(--tafel);border-top:1px solid var(--linie);z-index:5}
   #unten a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;color:var(--leise);text-decoration:none;font-weight:500}
   #unten .sym{width:28px;height:28px;opacity:.7} #unten a[aria-current=page]{color:var(--text);background:var(--hoch)} #unten a[aria-current=page] .sym{opacity:1} #unten a[data-n=reservate]{display:none}
@@ -232,6 +233,7 @@ details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;g
   #karte{grid-template-rows:none;grid-template-columns:minmax(0,1fr) 316px} #tafel{border:0;border-left:1px solid var(--linie);overflow:auto} #typen{gap:6px} #typen button{font-size:14px;gap:4px;padding:4px 2px} #typen .sym{width:22px;height:22px} #arten{flex-wrap:wrap;overflow:visible}
   #unten{grid-template-columns:repeat(6,1fr)} #unten a[data-n=reservate]{display:flex;order:-1} #unten a{flex-direction:row;gap:6px} :root{--unten:calc(46px + var(--su))} #leiste{display:none} main{padding-top:var(--so)}
 }
+@media(max-width:1199px){#leiste .klein{display:none}}
 @media(min-width:600px) and (max-width:999px){.raster{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:520px){.paare.stapel{display:block} .paare.stapel dd{margin-bottom:10px} .paare.stapel dd:last-child{margin-bottom:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -239,6 +241,7 @@ details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;g
 </head>
 <body data-ansicht="karte">
 <header id="leiste">
+  <span class="name"><svg viewBox="122 68 268 380" aria-hidden="true"><path d="M256 446L147.4 289.1A132 132 0 1 1 364.6 289.1Z" fill="#f0e3cb"/><path d="M256 126l20.6 59.7 63.1 1.1-50.4 38 18.4 60.4-51.7-36.2-51.7 36.2 18.4-60.4-50.4-38 63.1-1.1z" fill="#b8492f"/></svg><span>theHunter<br>Jagdkarte</span></span>
   <a class="marke" href="#reservate" title="Reservat wechseln"><span id="wo">Reservat wählen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
   <nav class="reiter" aria-label="Bereiche"></nav>
   <span class="klein">Inoffizielle Fan-Seite</span>
@@ -1252,7 +1255,7 @@ function zeige(h, zurueck) {
 function stelle({a, b}, zurueck) {
   document.body.dataset.ansicht = a; if (a === 'tier') maleTier(b); else MALE[a]?.();
   $$('[data-n]').forEach(n => n.dataset.n === (a === 'tier' ? 'tiere' : a) ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'));
-  document.title = [a === 'tier' ? TIER[b].n : a !== 'karte' && NAV.find(n => n[0] === a)[1], !OHNE.includes(a) && HIER.n, TITEL_SEITE].filter(Boolean).join(' · ');
+  document.title = a === 'karte' ? `${TITEL_SEITE} · ${HIER.n}` : [a === 'tier' ? TIER[b].n : NAV.find(n => n[0] === a)[1], !OHNE.includes(a) && HIER.n, TITEL_SEITE].filter(Boolean).join(' · ');
   if (a !== 'karte') { $('#' + a).scrollTop = zurueck ? hoehen[merkplatz(a)] || 0 : 0; if (a === 'hilfe' && b) document.getElementById('h-' + b)?.scrollIntoView({block: 'start'}); }
   neuGross();
 }
