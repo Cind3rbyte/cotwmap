@@ -4,7 +4,7 @@ Interaktive Karten für alle 20 Reservate in theHunter: Call of the Wild, auf De
 
 Interactive maps of all 20 reserves in theHunter: Call of the Wild, in German and English.
 
-**https://cind3rbyte.github.io/goodnight-ranch-jagdkarte/**
+**https://cind3rbyte.github.io/cotwmap/**
 
 ![Goodnight Ranch](vorschau.jpg)
 
@@ -33,7 +33,7 @@ Lad den Ordner herunter und öffne `index.html` im Browser, mehr brauchst du nic
 
 ### Fehler gefunden?
 
-Dann [schreib ihn hier auf](https://github.com/Cind3rbyte/goodnight-ranch-jagdkarte/issues), am besten mit einem Screenshot aus dem Spiel.
+Dann [schreib ihn hier auf](https://github.com/Cind3rbyte/cotwmap/issues), am besten mit einem Screenshot aus dem Spiel.
 
 ## English
 
@@ -60,7 +60,7 @@ Download the folder and open `index.html` in your browser, that's all. Markers, 
 
 ### Found a mistake?
 
-[Report it here](https://github.com/Cind3rbyte/goodnight-ranch-jagdkarte/issues), ideally with a screenshot from the game.
+[Report it here](https://github.com/Cind3rbyte/cotwmap/issues), ideally with a screenshot from the game.
 
 ## Rechte / Legal
 
