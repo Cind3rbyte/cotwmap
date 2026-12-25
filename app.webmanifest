@@ -1,8 +1,7 @@
 {
-  "name": "theHunter Jagdkarte",
-  "short_name": "Jagdkarte",
-  "description": "Interaktive Karten für alle 20 Reservate in theHunter: Call of the Wild. Uhrzeit einstellen und sehen, welches Tier gerade wo trinkt, frisst oder schläft.",
-  "lang": "de",
+  "name": "COTW Map",
+  "short_name": "COTW Map",
+  "description": "Uhrzeit einstellen und sehen, welches Tier gerade wo trinkt, frisst oder schläft. Karten für alle 20 Reservate in theHunter: Call of the Wild. Also in English: see which animals are drinking, feeding or resting, and where.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
